@@ -1,3 +1,9 @@
+---
+title: "Module 2: Variables in Python"
+parent: Lessons
+nav_order: 2
+---
+
 # Lesson: Variables in Python
 
 **Time:** 45–60 minutes · **Level:** Absolute beginner · **You need:** Python 3 installed

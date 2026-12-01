@@ -1,3 +1,9 @@
+---
+title: "Practice #1: Pet Store Food Calculator"
+parent: Practice
+nav_order: 1
+---
+
 # Practice #1: Pet Store Food Calculator
 
 Practice for [Variables in Python](../lessons/02-variables.md).

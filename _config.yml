@@ -1,0 +1,10 @@
+title: SkillsUSA Python Academy 2027
+description: Learn Python from zero and prepare for SkillsUSA programming.
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+search_enabled: true
