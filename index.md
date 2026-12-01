@@ -14,3 +14,4 @@ This is an independent practice curriculum, not official SkillsUSA material. Con
 1. Install [Python 3](https://www.python.org/downloads/).
 2. Open [Module 2: Variables in Python](lessons/02-variables.md).
 3. Try [Practice #1: Pet Store Food Calculator](practice/01-pet-store-food-calculator.md).
+4. Continue with [Module 3: Functions in Python](lessons/03-functions.md).
