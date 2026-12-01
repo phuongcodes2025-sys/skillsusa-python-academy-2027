@@ -33,4 +33,4 @@ For each problem, write down the expected inputs and outputs first. Then test a 
 
 Install [Python 3](https://www.python.org/downloads/), confirm you can launch it, and try printing `Welcome to SkillsUSA Programming`. The [Python Beginner's Guide](https://wiki.python.org/moin/BeginnersGuide) and [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) are good companions.
 
-**Status:** This README is the curriculum roadmap. Full lessons, quizzes, project files, and the timed exam are not yet published.
+**Status:** Published so far: [Lesson: Variables in Python](lessons/02-variables.md) and [Practice #1: Pet Store Food Calculator](practice/01-pet-store-food-calculator.md). The remaining lessons, quizzes, projects, and the timed exam are not yet published.
