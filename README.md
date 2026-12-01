@@ -33,4 +33,8 @@ For each problem, write down the expected inputs and outputs first. Then test a 
 
 Install [Python 3](https://www.python.org/downloads/), confirm you can launch it, and try printing `Welcome to SkillsUSA Programming`. The [Python Beginner's Guide](https://wiki.python.org/moin/BeginnersGuide) and [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/) are good companions.
 
+## Python Coach agent
+
+The [`agent/`](agent/) folder defines a Socratic coach for students who cannot use the internet or AI on contest day: it asks questions, gives 3-level hints, never writes full solutions, scores work with the six SkillsUSA criteria, and drills interview answers. A Copilot Studio setup guide is planned as a later step.
+
 **Status:** This README is the curriculum roadmap. Full lessons, quizzes, project files, and the timed exam are not yet published.
