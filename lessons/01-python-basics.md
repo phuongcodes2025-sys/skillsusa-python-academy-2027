@@ -1,3 +1,9 @@
+---
+title: "Module 1: Python Basics"
+parent: Lessons
+nav_order: 1
+---
+
 # Module 1: Python Basics
 
 Harvard-style lecture for students with zero technical background.
